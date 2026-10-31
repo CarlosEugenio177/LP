@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlos Eugênio | Engenheiro de Software</title>
+<meta name="description" content="Tecnologia para escalar o seu negócio. Automação, dados, agentes de IA e landing pages.">
+<meta property="og:title" content="Carlos Eugênio | Engenheiro de Software">
+<meta property="og:description" content="Tecnologia para escalar o seu negócio.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f6f7f9">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<nav aria-label="Navegação principal"><div class="w"><b>Carlos Eugênio</b><div><a href="#servicos">Serviços</a><a href="#trabalhos" id="nt" hidden>Trabalhos</a><a href="#depoimentos">Depoimentos</a><a href="#sobre">Sobre</a></div></div></nav>
+
+<main id="conteudo">
+<header class="hero"><div class="w">
+  <div class="ph"><div class="av" id="av" role="img" aria-label="Foto de Carlos Eugênio">CE</div></div>
+  <div>
+    <p class="hi">Prazer, Carlos Eugênio.</p>
+    <h1>Engenheiro de Software</h1>
+    <p class="tag">Tecnologia para escalar o seu <span class="sr">negócio.</span></p>
+    <a class="go" href="#servicos">Conheça meu trabalho&nbsp;↓</a>
+  </div>
+</div></header>
+
+<section id="servicos"><div class="w">
+  <h2>Serviços</h2>
+  <div class="bento" id="svcs"></div>
+</div></section>
+
+<section id="trabalhos" hidden><div class="w">
+  <h2>Trabalhos</h2>
+  <div id="works"></div>
+</div></section>
+
+<section class="dep" id="depoimentos"><div class="w">
+  <h2>Depoimentos</h2>
+  <p class="sub">O que dizem sobre meu trabalho.</p>
+  <div class="testimonial-carousel" id="testimonial-carousel">
+    <article class="testimonial-card" aria-live="polite" aria-atomic="true">
+      <div class="testimonial-quote">
+        <span class="quote-mark" aria-hidden="true">“</span>
+        <blockquote id="testimonial-quote"></blockquote>
+      </div>
+      <cite><b id="testimonial-author"></b><span id="testimonial-handle"></span></cite>
+    </article>
+    <div class="carousel-controls" id="testimonial-controls" hidden>
+      <button class="carousel-arrow" id="testimonial-prev" type="button" aria-label="Depoimento anterior">←</button>
+      <div class="carousel-dots" id="testimonial-dots" aria-label="Escolher depoimento"></div>
+      <button class="carousel-arrow" id="testimonial-next" type="button" aria-label="Próximo depoimento">→</button>
+    </div>
+  </div>
+</div></section>
+
+<section class="dg"><div class="w">
+  <div class="diagnostic-intro">
+    <p class="eyebrow">UM PRÓXIMO PASSO MAIS CLARO</p>
+    <h2 id="diagnostic-prompt-title"></h2>
+    <p class="sub" id="diagnostic-prompt-description"></p>
+    <button class="btn p diagnostic-start" id="diagnostic-start" type="button">Começar diagnóstico <span aria-hidden="true">→</span></button>
+  </div>
+</div></section>
+
+<section class="sob" id="sobre"><div class="w">
+  <div class="ph"><div class="av" id="av2" aria-hidden="true">CE</div></div>
+  <div>
+    <p>Sou Carlos Eugênio, engenheiro de software de Teresina (PI). Trabalho com automação, dados, agentes de IA e landing pages para empresas e negócios.</p>
+    <a class="btn p" id="cta" href="https://api.whatsapp.com/send/?phone=5586994391122" target="_blank" rel="noopener">Falar comigo no WhatsApp</a>
+    <div class="lk" id="links"></div>
+  </div>
+</div></section>
+</main>
+
+<dialog class="diagnostic-dialog" id="diagnostic-dialog" aria-labelledby="diagnostic-title">
+  <div class="diagnostic-shell">
+    <header class="diagnostic-header">
+      <span class="diagnostic-brand">Carlos Eugênio</span>
+      <button class="diagnostic-close" id="diagnostic-close" type="button" aria-label="Fechar diagnóstico">×</button>
+    </header>
+    <div class="diagnostic-content">
+      <div class="diagnostic-heading">
+        <p class="eyebrow">DIAGNÓSTICO RÁPIDO <span aria-hidden="true">·</span> 1 MINUTO</p>
+        <h2 id="diagnostic-title">Vamos encontrar o próximo passo.</h2>
+      </div>
+      <div class="app" id="quiz" aria-live="polite"></div>
+    </div>
+    <p class="diagnostic-footnote">Suas respostas só serão enviadas se você escolher continuar pelo WhatsApp.</p>
+  </div>
+</dialog>
+
+<footer><div class="w">© 2026 Carlos Eugênio. Todos os direitos reservados.</div></footer>
+
+<a class="wa" id="wa" href="https://api.whatsapp.com/send/?phone=5586994391122" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+
+<script src="script.js" defer></script>
+</body>
+</html>
