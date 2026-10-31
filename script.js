@@ -5,11 +5,11 @@ const C={
   whatsapp:"5586994391122",   // DDI+DDD+número, só dígitos
   avatar:FOTO,                  // ex.: "carlos.jpg" (foto vertical, rosto centralizado)
   links:[                     // url vazia = não aparece
-    {t:"WhatsApp",u:"wa"},
+    {t:"WhatsApp",u:"wa.me/5586994391122"},
     {t:"E-mail",u:"mailto:carloseugeniomendes.p.l@gmail.com"},
-    {t:"GitHub",u:""},
-    {t:"LinkedIn",u:""},
-    {t:"Instagram",u:""}
+    {t:"GitHub",u:"https://github.com/CarlosEugenio177"},
+    {t:"LinkedIn",u:"https://www.linkedin.com/in/carlos-eugenio-landim/"},
+    {t:"Instagram",u:"https://www.instagram.com/eugeniomendesp/"}
   ]
 };
 // TRABALHOS REAIS (máx. 3). Lista vazia = seção e menu não aparecem. Campos vazios são omitidos.
