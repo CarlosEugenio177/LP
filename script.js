@@ -19,7 +19,7 @@ const T=[
     before:"Carlos é fora de série, além de entender demais sobre o assunto em si, o que traz muita segurança na hora de solicitar algo, porque ele realmente sabe o que está fazendo, o acompanhamento é sensacional, sempre responde rápido e de forma eficiente. Desde que a gente começou a trabalhar com ele a parte tecnológica da empresa deu ",
     highlight:"um salto gigantesco",
     after:", só tenho a agradecer por essa parceria!",
-    author:"Tráfego.SA Negócios Físicos",
+    author:"Tráfego Negócios Físicos",
     handle:"@trafegonegociosfisicos"
   }
 ];
