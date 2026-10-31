@@ -1,6 +1,6 @@
 // ================= EDITE AQUI =================
 // Use a imagem local; deixe vazio para exibir as iniciais.
-const FOTO="1791296996789.jpg";
+const FOTO="1792599563829.png";
 const C={
   whatsapp:"5586994391122",   // DDI+DDD+número, só dígitos
   avatar:FOTO,                  // ex.: "carlos.jpg" (foto vertical, rosto centralizado)
