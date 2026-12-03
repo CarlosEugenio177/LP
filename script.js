@@ -1,6 +1,6 @@
 // ================= EDITE AQUI =================
 // Use a imagem local; deixe vazio para exibir as iniciais.
-const FOTO="1792599563829.png";
+const FOTO="foto.webp";
 const C={
   whatsapp:"5586994391122",   // DDI+DDD+número, só dígitos
   avatar:FOTO,                  // ex.: "carlos.jpg" (foto vertical, rosto centralizado)
@@ -37,6 +37,12 @@ const S=[
 ];
 const hello="Olá, vim do seu link da bio";
 const wa=m=>`https://api.whatsapp.com/send/?phone=${C.whatsapp}&text=${encodeURIComponent(m)}&type=phone_number&app_absent=0`;
+// Vercel Analytics: fila de eventos + clique em qualquer link do WhatsApp
+window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};
+document.addEventListener("click",e=>{
+ const a=e.target.closest('a[href*="whatsapp.com"],a[href*="wa.me"]');
+ if(a)window.va("event",{name:"WhatsApp",origem:a.id||a.closest("section,dialog")?.id||"outro"});
+});
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
